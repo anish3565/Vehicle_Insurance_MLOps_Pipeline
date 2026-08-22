@@ -53,8 +53,8 @@ class Proj1Data:
             if "_id" in df.columns:
                 df = df.drop(columns=["_id"])
 
-            if "id" in df.columns:
-                df = df.drop(columns=["id"])
+            # if "id" in df.columns:
+            #     df = df.drop(columns=["id"])
 
             df.replace({"na": np.nan}, inplace=True)
             return df
