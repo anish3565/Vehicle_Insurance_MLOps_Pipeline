@@ -4,6 +4,5 @@ setup(
     name="src",
     version="0.0.1",
     author="Anish Tripathi",
-    author_email="tripathianish12@gmail.com",
     packages=find_packages()
 )
